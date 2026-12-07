@@ -1177,9 +1177,7 @@
   "order": 53,
   "active": true,
   "mirrors": [],
-  "urlBitrates": {
-   "http://purefm.atunwadigital.streamguys1.com/purefm": 128
-  },
+  "urlBitrates": {},
   "mirrorBitrates": []
  },
  {
