@@ -1,0 +1,2398 @@
+[
+ {
+  "name": "Citi FM 97.3",
+  "displayName": "Citi FM 97.3",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://citi973fm.radioca.st/index.html:80/;stream.mp3",
+  "website": "https://citinewsroom.com/",
+  "logo": "https://citinewsroom.com/wp-content/uploads/2019/08/cnr_logo_web.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 1,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://citi973fm.radioca.st/index.html:80/;stream.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Joy FM 99.7",
+  "displayName": "Joy FM 99.7",
+  "city": "Accra",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "https://mmg.streamguys1.com/JoyFM-mp3",
+  "website": "https://www.myjoyonline.com/",
+  "logo": "https://cdn-profiles.tunein.com/s7540/images/logog.png?t=152102",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 2,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mmg.streamguys1.com/JoyFM-mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Peace FM 104.3",
+  "displayName": "Peace FM 104.3",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://peacefm-atunwadigital.streamguys1.com/peacefm",
+  "website": "https://www.peacefmonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 3,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://peacefm-atunwadigital.streamguys1.com/peacefm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Nhyira FM 104.5",
+  "displayName": "Nhyira FM 104.5",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://mmg.streamguys1.com/NhyiraFM-mp3",
+  "website": "https://www.myjoyonline.com/",
+  "logo": "https://cdn-profiles.tunein.com/s113346/images/logod.jpg?t=638925144420000000",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 4,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mmg.streamguys1.com/NhyiraFM-mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ghana Music Radio",
+  "displayName": "Ghana Music Radio",
+  "city": "Accra",
+  "genre": "Music \u2022 Highlife",
+  "streamUrl": "https://streaming.radio.co/s92f890821/listen",
+  "website": "http://www.ghanamusicradio.com/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/2/7042.v2.png",
+  "bitrate": 190,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Online Radio",
+  "order": 5,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://streaming.radio.co/s92f890821/listen": 190
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ahenfie FM 106.1",
+  "displayName": "Ahenfie FM 106.1",
+  "city": "Kumasi",
+  "genre": "Music \u2022 Entertainment",
+  "streamUrl": "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3",
+  "website": "",
+  "logo": "https://cdn-profiles.tunein.com/s350080/images/logod.png?t=639145179930000000",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 6,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Adom FM 106.3",
+  "displayName": "Adom FM 106.3",
+  "city": "Accra",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "https://mmg.streamguys1.com/AdomFM-mp3",
+  "website": "https://www.adomonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 7,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mmg.streamguys1.com/AdomFM-mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Hitz FM 103.9",
+  "displayName": "Hitz FM 103.9",
+  "city": "Accra",
+  "genre": "Music \u2022 Entertainment",
+  "streamUrl": "https://mmg.streamguys1.com/HitzFM-mp3",
+  "website": "https://www.myjoyonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 8,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mmg.streamguys1.com/HitzFM-mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Uniiq FM 95.7 (GBC)",
+  "displayName": "Uniiq FM 95.7 (GBC)",
+  "city": "Accra",
+  "genre": "Music \u2022 Entertainment",
+  "streamUrl": "https://mediagh.us:2000/stream/uniiqfm",
+  "website": "https://www.gbcghanaonline.com/",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 9,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mediagh.us:2000/stream/uniiqfm": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Asempa FM 94.7",
+  "displayName": "Asempa FM 94.7",
+  "city": "Accra",
+  "genre": "Sports \u2022 Talk",
+  "streamUrl": "https://mmg.streamguys1.com/AsempaFM-mp3",
+  "website": "https://www.myjoyonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 10,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mmg.streamguys1.com/AsempaFM-mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Parousia Radio",
+  "displayName": "Parousia Radio",
+  "city": "",
+  "genre": "Christian \u2022 Gospel",
+  "streamUrl": "https://radio.parousiaempire.org:8000/radio.mp3",
+  "website": "https://radio.parousiaempire.org/public/parousia_radio",
+  "logo": "https://radio.parousiaempire.org/static/uploads/parousia_radio/album_art.1744238663.jpg",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 11,
+  "active": true,
+  "mirrors": [
+   "https://node-28.zeno.fm/vg1ax9tvz1zuv.aac?rj-ttl=5&rj-tok=AAABdx0OKOIATeRO4Na-9X5L0g"
+  ],
+  "urlBitrates": {
+   "https://radio.parousiaempire.org:8000/radio.mp3": 192,
+   "https://node-28.zeno.fm/vg1ax9tvz1zuv.aac?rj-ttl=5&rj-tok=AAABdx0OKOIATeRO4Na-9X5L0g": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://node-28.zeno.fm/vg1ax9tvz1zuv.aac?rj-ttl=5&rj-tok=AAABdx0OKOIATeRO4Na-9X5L0g",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "PentRadio 100.1",
+  "displayName": "PentRadio 100.1",
+  "city": "Kumasi",
+  "genre": "Gospel \u2022 Christian",
+  "streamUrl": "https://stream.zeno.fm/3zqct1ury8quv",
+  "website": "",
+  "logo": "https://cdn-profiles.tunein.com/s301937/images/bannero.jpg?t=639101384010000000",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 12,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/3zqct1ury8quv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Angel FM",
+  "displayName": "Angel FM",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://atunwadigital.streamguys1.com/angelfm",
+  "website": "https://angelfmonlinegh.com/",
+  "logo": "https://cdn-profiles.tunein.com/s110138/images/logoq.jpg?t=158204",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 13,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://atunwadigital.streamguys1.com/angelfm": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Okay FM 101.7",
+  "displayName": "Okay FM 101.7",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "http://okayfm.atunwadigital.streamguys1.com/okayfm",
+  "website": "https://okayfm.peacefmonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 14,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://okayfm.atunwadigital.streamguys1.com/okayfm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kibi Radio",
+  "displayName": "Kibi Radio",
+  "city": "Kibi",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zenolive.com/ep91zyvc9zquv",
+  "website": "",
+  "logo": "https://cdn-profiles.tunein.com/s306196/images/logod.jpg?t=636909194580000000",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Eastern",
+  "order": 15,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zenolive.com/ep91zyvc9zquv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "TW Radio 88.9",
+  "displayName": "TW Radio 88.9",
+  "city": "Winneba",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://a00.w3gradle.com/a21.mp3",
+  "website": "https://twradiogh.com/",
+  "logo": "https://cdn-profiles.tunein.com/s235196/images/logod.jpg?t=638798349370000000",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Central",
+  "order": 16,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://a00.w3gradle.com/a21.mp3": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Evangelist Oduro Radio",
+  "displayName": "Evangelist Oduro Radio",
+  "city": "",
+  "genre": "Akan \u2022 Christian",
+  "streamUrl": "https://listen.openstream.co/4103/audio",
+  "website": "https://soundcloud.com/evangelistoduro/",
+  "logo": "https://cdn-profiles.tunein.com/s336934/images/logod.png?t=638711993140000000",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 17,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.openstream.co/4103/audio": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Asenteman Radio",
+  "displayName": "Asenteman Radio",
+  "city": "",
+  "genre": "Music",
+  "streamUrl": "https://node-31.zeno.fm/whaba8v8d4duv?rj-ttl=5&rj-tok=AAABdtY3N84AAc3outs3-ohyeA",
+  "website": "https://www.asantemanradioonline.com/",
+  "logo": "https://cdn-profiles.tunein.com/s224923/images/bannerx.jpg?t=636808145780000000",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 18,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-31.zeno.fm/whaba8v8d4duv?rj-ttl=5&rj-tok=AAABdtY3N84AAc3outs3-ohyeA": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ahotor FM 92.3",
+  "displayName": "Ahotor FM 92.3",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://node-07.zeno.fm/bbpfy9pk21zuv?rj-ttl=5&rj-tok=AAABdtJi4QkAQOQEu89yxCY6mw",
+  "website": "http://www.ahotoronline.com/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s270288g.png",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 19,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-07.zeno.fm/bbpfy9pk21zuv?rj-ttl=5&rj-tok=AAABdtJi4QkAQOQEu89yxCY6mw": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Hello FM 102.1",
+  "displayName": "Hello FM 102.1",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://atunwadigital.streamguys1.com/hellofm",
+  "website": "https://hellofm.peacefmonline.com/",
+  "logo": "",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 20,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://atunwadigital.streamguys1.com/hellofm": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Soul FM 97.5",
+  "displayName": "Soul FM 97.5",
+  "city": "Accra",
+  "genre": "Music \u2022 Soul",
+  "streamUrl": "https://stream.zeno.fm/0c2setohoirtv",
+  "website": "https://mysoulfmlive.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 21,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/0c2setohoirtv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Akomapa FM 89.3",
+  "displayName": "Akomapa FM 89.3",
+  "city": "Berekum",
+  "genre": "Christian \u2022 Music",
+  "streamUrl": "https://stream.streamgenial.stream/cxxs2usduv8uv",
+  "website": "",
+  "logo": "https://cdn.onlineradiobox.com/img/l/4/7084.v9.png",
+  "bitrate": 32,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Bono",
+  "order": 22,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.streamgenial.stream/cxxs2usduv8uv": 32
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Oyerepa FM 100.7",
+  "displayName": "Oyerepa FM 100.7",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://oyerepa-atunwadigital.streamguys1.com/oyerepa",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Oyerepa+100.7+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 23,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://oyerepa-atunwadigital.streamguys1.com/oyerepa": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Agoo FM 96.9",
+  "displayName": "Agoo FM 96.9",
+  "city": "Nkawkaw",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://agoofm-atunwadigital.streamguys1.com/agoofm",
+  "website": "",
+  "logo": "https://cdn-profiles.tunein.com/s228220/images/logod.jpg?t=636911170360000000",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Eastern",
+  "order": 24,
+  "active": true,
+  "mirrors": [
+   "https://atunwadigital.streamguys1.com/agoofm"
+  ],
+  "urlBitrates": {
+   "https://agoofm-atunwadigital.streamguys1.com/agoofm": 128,
+   "https://atunwadigital.streamguys1.com/agoofm": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://atunwadigital.streamguys1.com/agoofm",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "Sweet Melodies FM",
+  "displayName": "Sweet Melodies FM",
+  "city": "Accra",
+  "genre": "Gospel \u2022 Christian",
+  "streamUrl": "http://sweetmelodies.tk/stream1",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 25,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://sweetmelodies.tk/stream1": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "YFM 107.9",
+  "displayName": "YFM 107.9",
+  "city": "Accra",
+  "genre": "Music \u2022 Entertainment",
+  "streamUrl": "https://atunwadigital.streamguys1.com/yfm1025kumasi",
+  "website": "https://www.yfmghana.com/",
+  "logo": "https://cdn-profiles.tunein.com/s208875/images/logog.jpg?t=157140",
+  "bitrate": 256,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 26,
+  "active": true,
+  "mirrors": [
+   "https://atunwadigital.streamguys1.com/yfm1079accra",
+   "https://yfm1079accra-atunwadigital.streamguys1.com/yfm1079accra"
+  ],
+  "urlBitrates": {
+   "https://atunwadigital.streamguys1.com/yfm1025kumasi": 256,
+   "https://atunwadigital.streamguys1.com/yfm1079accra": 128,
+   "https://yfm1079accra-atunwadigital.streamguys1.com/yfm1079accra": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://atunwadigital.streamguys1.com/yfm1079accra",
+    "bitrate": 128
+   },
+   {
+    "url": "https://yfm1079accra-atunwadigital.streamguys1.com/yfm1079accra",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "Info Radio 91.1",
+  "displayName": "Info Radio 91.1",
+  "city": "Wa",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "http://stream.zeno.fm/ey34mac27vzuv",
+  "website": "https://www.inforadio.online/",
+  "logo": "https://static.wixstatic.com/media/398657_53ac3a9d0ffd4311a237f190ea1c867b%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/398657_53ac3a9d0ffd4311a237f190ea1c867b%7Emv2.jpg",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Upper West",
+  "order": 27,
+  "active": true,
+  "mirrors": [
+   "https://node-27.zeno.fm/ey34mac27vzuv?rj-ttl=5&rj-tok=AAABdyidjk4ACEJncwCTuO-dTg"
+  ],
+  "urlBitrates": {
+   "http://stream.zeno.fm/ey34mac27vzuv": 64,
+   "https://node-27.zeno.fm/ey34mac27vzuv?rj-ttl=5&rj-tok=AAABdyidjk4ACEJncwCTuO-dTg": 64
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://node-27.zeno.fm/ey34mac27vzuv?rj-ttl=5&rj-tok=AAABdyidjk4ACEJncwCTuO-dTg",
+    "bitrate": 64
+   }
+  ]
+ },
+ {
+  "name": "3FM 92.7",
+  "displayName": "3FM 92.7",
+  "city": "Accra",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "https://3fm-atunwadigital.streamguys1.com/3fm",
+  "website": "https://3news.com/",
+  "logo": "https://ui-avatars.com/api/?name=3FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 96,
+  "codec": "AAC",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 28,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://3fm-atunwadigital.streamguys1.com/3fm": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Opemsuo FM 104.7",
+  "displayName": "Opemsuo FM 104.7",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk \u2022 Culture",
+  "streamUrl": "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 29,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Luv FM 99.5",
+  "displayName": "Luv FM 99.5",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "https://mmg.streamguys1.com/LuvFM-mp3",
+  "website": "https://www.myjoyonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 30,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://mmg.streamguys1.com/LuvFM-mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Asaase Radio 99.5",
+  "displayName": "Asaase Radio 99.5",
+  "city": "Accra",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "http://stream.radiojar.com/cyg76xcvp0hvv",
+  "website": "https://asaaseradio.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 31,
+  "active": true,
+  "mirrors": [
+   "https://stream.radiojar.com/cyg76xcvp0hvv"
+  ],
+  "urlBitrates": {
+   "http://stream.radiojar.com/cyg76xcvp0hvv": 128,
+   "https://stream.radiojar.com/cyg76xcvp0hvv": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://stream.radiojar.com/cyg76xcvp0hvv",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "Power FM 97.9",
+  "displayName": "Power FM 97.9",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/npdpjb8iyesvv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Power+97.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 32,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/npdpjb8iyesvv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "PentRadio 107.9",
+  "displayName": "PentRadio 107.9",
+  "city": "Takoradi",
+  "genre": "Gospel \u2022 Christian",
+  "streamUrl": "https://stream.zeno.fm/84f29pevuxhvv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 33,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/84f29pevuxhvv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Gold 90.5",
+  "displayName": "Radio Gold 90.5",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://radiogold-atunwadigital.streamguys1.com/radiogold",
+  "website": "https://radiogoldlive.com/",
+  "logo": "https://ui-avatars.com/api/?name=Radio+Gold&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 48,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 34,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radiogold-atunwadigital.streamguys1.com/radiogold": 48
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio XYZ 93.1",
+  "displayName": "Radio XYZ 93.1",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/jlcgxhhwoymvv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Radio+XYZ&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 35,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/jlcgxhhwoymvv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kente Radio",
+  "displayName": "Kente Radio",
+  "city": "Diaspora",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://streamer.radio.co:80/s362651905/listen",
+  "website": "https://www.kenteradio.com/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/6/77106.v6.png",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Online Radio",
+  "order": 36,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://streamer.radio.co:80/s362651905/listen": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sporty FM",
+  "displayName": "Sporty FM",
+  "city": "Accra",
+  "genre": "Sports",
+  "streamUrl": "https://sportyfm-atunwadigital.streamguys1.com/sportyfm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=SportyFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 37,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://sportyfm-atunwadigital.streamguys1.com/sportyfm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Starr FM 103.5",
+  "displayName": "Starr FM 103.5",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://starrfm-atunwadigital.streamguys1.com/starrfm",
+  "website": "https://starrfm.com.gh/",
+  "logo": "https://ui-avatars.com/api/?name=Starr+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 38,
+  "active": true,
+  "mirrors": [
+   "https://atunwadigital.streamguys1.com/starrfm"
+  ],
+  "urlBitrates": {
+   "https://starrfm-atunwadigital.streamguys1.com/starrfm": 128,
+   "https://atunwadigital.streamguys1.com/starrfm": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://atunwadigital.streamguys1.com/starrfm",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "Oman FM 107.1",
+  "displayName": "Oman FM 107.1",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://omanfm-atunwadigital.streamguys1.com/omanfm",
+  "website": "https://www.omanfm1071.com/",
+  "logo": "",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 39,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://omanfm-atunwadigital.streamguys1.com/omanfm": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sompa FM 93.1",
+  "displayName": "Sompa FM 93.1",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 40,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "YFM 97.9 Takoradi",
+  "displayName": "YFM 97.9 Takoradi",
+  "city": "Takoradi",
+  "genre": "Music \u2022 Entertainment",
+  "streamUrl": "https://atunwadigital.streamguys1.com/yfm979takoradi",
+  "website": "https://www.yfmghana.com/",
+  "logo": "https://cdn-profiles.tunein.com/s208875/images/logog.jpg?t=157140",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 41,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://atunwadigital.streamguys1.com/yfm979takoradi": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Vision FM 102.7",
+  "displayName": "Vision FM 102.7",
+  "city": "Takoradi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.lensnetworks.com/proxy/vision1027?mp=%2Fstream",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Vision+102.7+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 42,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.lensnetworks.com/proxy/vision1027?mp=%2Fstream": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Connect FM 97.1",
+  "displayName": "Connect FM 97.1",
+  "city": "Takoradi",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "https://node-04.zeno.fm/13tbqr42u8quv?rj-ttl=5&rj-tok=AAABdxzzpuYA9jSATDr69lNONQ",
+  "website": "https://3news.com/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/3/76093.v5.png",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 43,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-04.zeno.fm/13tbqr42u8quv?rj-ttl=5&rj-tok=AAABdxzzpuYA9jSATDr69lNONQ": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Obrempon FM 91.7",
+  "displayName": "Obrempon FM 91.7",
+  "city": "Agona Swedru",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://node-10.zeno.fm/qr6xwu5v44zuv?rj-ttl=5&rj-tok=AAABdyhUhlwA1VQOJp-Xu7rfSg",
+  "website": "http://www.obremponfmnewsroom.com/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/6/91546.v2.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Central",
+  "order": 44,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-10.zeno.fm/qr6xwu5v44zuv?rj-ttl=5&rj-tok=AAABdyhUhlwA1VQOJp-Xu7rfSg": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Oroko Radio",
+  "displayName": "Oroko Radio",
+  "city": "Accra",
+  "genre": "Alternative \u2022 Community",
+  "streamUrl": "https://oroko-radio.radiocult.fm/stream",
+  "website": "https://oroko.live/",
+  "logo": "",
+  "bitrate": 320,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Online Radio",
+  "order": 45,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://oroko-radio.radiocult.fm/stream": 320
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Dadi FM 100.3",
+  "displayName": "Dadi FM 100.3",
+  "city": "Koforidua",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://node-04.zeno.fm/afzd4f4nq7zuv?rj-ttl=5&rj-tok=AAABdyiroWQAN3agP4vCJME8ig",
+  "website": "",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/1/6981.v5.png",
+  "bitrate": 122,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Eastern",
+  "order": 46,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-04.zeno.fm/afzd4f4nq7zuv?rj-ttl=5&rj-tok=AAABdyiroWQAN3agP4vCJME8ig": 122
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Moonlite FM 102.3",
+  "displayName": "Moonlite FM 102.3",
+  "city": "Sunyani",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.lensnetworks.com/proxy/moonlite?mp=/stream",
+  "website": "https://www.moonlitefm.com/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/7/88347.v5.png",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Bono",
+  "order": 47,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.lensnetworks.com/proxy/moonlite?mp=/stream": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Happy FM 98.9",
+  "displayName": "Happy FM 98.9",
+  "city": "Accra",
+  "genre": "Sports \u2022 Talk",
+  "streamUrl": "https://happyfm989accra-atunwadigital.streamguys1.com/happyfm989accra",
+  "website": "https://www.happyghana.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 48,
+  "active": true,
+  "mirrors": [
+   "https://atunwadigital.streamguys1.com/happyfm989accra"
+  ],
+  "urlBitrates": {
+   "https://happyfm989accra-atunwadigital.streamguys1.com/happyfm989accra": 128,
+   "https://atunwadigital.streamguys1.com/happyfm989accra": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://atunwadigital.streamguys1.com/happyfm989accra",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "City FM",
+  "displayName": "City FM",
+  "city": "Accra",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://citi973fm.radioca.st/index.html:80/stream.mp3",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=City+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 49,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://citi973fm.radioca.st/index.html:80/stream.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Fox FM 97.9",
+  "displayName": "Fox FM 97.9",
+  "city": "Kumasi",
+  "genre": "Sports \u2022 Talk",
+  "streamUrl": "https://foxfm-atunwadigital.streamguys1.com/foxfm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Fox+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 50,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://foxfm-atunwadigital.streamguys1.com/foxfm": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Torq Radio",
+  "displayName": "Torq Radio",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://s4.radio.co/se63becd16/listen",
+  "website": "https://www.torqradio.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 51,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://s4.radio.co/se63becd16/listen": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sankofa Radio",
+  "displayName": "Sankofa Radio",
+  "city": "Diaspora",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "https://ssl.nexuscast.com:8060/stream",
+  "website": "https://www.sankofaradio.com/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s111596q.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Online Radio",
+  "order": 52,
+  "active": true,
+  "mirrors": [
+   "https://ssl.nexuscast.com:8060/stream?hash=1687731061009.mp3"
+  ],
+  "urlBitrates": {
+   "https://ssl.nexuscast.com:8060/stream": 128,
+   "https://ssl.nexuscast.com:8060/stream?hash=1687731061009.mp3": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://ssl.nexuscast.com:8060/stream?hash=1687731061009.mp3",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "Pure FM 95.7",
+  "displayName": "Pure FM 95.7",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "http://purefm.atunwadigital.streamguys1.com/purefm",
+  "website": "http://mypurefmonline.com/",
+  "logo": "https://cdn-profiles.tunein.com/s293349/images/logoq.png?t=155861",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 53,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://purefm.atunwadigital.streamguys1.com/purefm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kapital Radio 97.1",
+  "displayName": "Kapital Radio 97.1",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://shoutcast.k-planet.eu/8012/stream",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Kapital+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 224,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 54,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://shoutcast.k-planet.eu/8012/stream": 224
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Hills FM Online",
+  "displayName": "Hills FM Online",
+  "city": "",
+  "genre": "General",
+  "streamUrl": "https://radiohost.ifastekpanel.com/listen/hills-fm-online/live",
+  "website": "https://radiohost.ifastekpanel.com/hills-fm-online",
+  "logo": "https://radiohost.ifastekpanel.com/storage/artwork/logos/85.jpg",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 55,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radiohost.ifastekpanel.com/listen/hills-fm-online/live": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sompa FM 101.1",
+  "displayName": "Sompa FM 101.1",
+  "city": "Tarkwa",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/ey5mddtbdfeuv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 56,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/ey5mddtbdfeuv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sompa FM 106.5",
+  "displayName": "Sompa FM 106.5",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream-281.zeno.fm/55sg1lh4pqquv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 57,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream-281.zeno.fm/55sg1lh4pqquv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sompa FM 93.1",
+  "displayName": "Sompa FM 93.1",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/erjhljewkybuv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 58,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/erjhljewkybuv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "West End Radio 100.7",
+  "displayName": "West End Radio 100.7",
+  "city": "Takoradi",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/47nz3zut26duv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=West+End+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 59,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/47nz3zut26duv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kok Radio",
+  "displayName": "Kok Radio",
+  "city": "",
+  "genre": "Gospel",
+  "streamUrl": "https://node-09.zeno.fm/z5xgdb10tueuv?rj-ttl=5&rj-tok=AAABdyhRNhYAD5pHHiZ5Z5lGsQ",
+  "website": "http://www.kokradiogh.com/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/3/75523.v2.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 60,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-09.zeno.fm/z5xgdb10tueuv?rj-ttl=5&rj-tok=AAABdyhRNhYAD5pHHiZ5Z5lGsQ": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Wooden Radio",
+  "displayName": "Wooden Radio",
+  "city": "Diaspora",
+  "genre": "Music \u2022 News",
+  "streamUrl": "https://stream-177.zeno.fm/9ux8wtex9qzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5dXg4d3RleDlxenV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ing1bkVDYXc3U0s2SWthYXB2N1AzS2ciLCJpYXQiOjE3Nzg3NjEwNDAsImV4cCI6MTc3ODc2MTEwMH0.bpcOy_nBeZB2AShOKKJe3ETFoaWPT7_F3o6Vhn3K0dQ",
+  "website": "https://www.woodenradio.co/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/2/87062.v9.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Online Radio",
+  "order": 61,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream-177.zeno.fm/9ux8wtex9qzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5dXg4d3RleDlxenV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ing1bkVDYXc3U0s2SWthYXB2N1AzS2ciLCJpYXQiOjE3Nzg3NjEwNDAsImV4cCI6MTc3ODc2MTEwMH0.bpcOy_nBeZB2AShOKKJe3ETFoaWPT7_F3o6Vhn3K0dQ": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Onua FM 95.1",
+  "displayName": "Onua FM 95.1",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://onuafm-atunwadigital.streamguys1.com/onuafm",
+  "website": "https://3news.com/",
+  "logo": "https://ui-avatars.com/api/?name=Onua+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 95,
+  "codec": "AAC",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 62,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://onuafm-atunwadigital.streamguys1.com/onuafm": 95
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio HCI Today",
+  "displayName": "Radio HCI Today",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://listen.radioking.com/radio/359962/stream/409477",
+  "website": "https://radioking.com/",
+  "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 63,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.radioking.com/radio/359962/stream/409477": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ofoforo Radio 96.7",
+  "displayName": "Ofoforo Radio 96.7",
+  "city": "Cape Coast",
+  "genre": "Gospel \u2022 News",
+  "streamUrl": "https://stream.zeno.fm/ozztgqgqeuotv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Central",
+  "order": 64,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/ozztgqgqeuotv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sika FM 99.3",
+  "displayName": "Sika FM 99.3",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://sikkafm-atunwadigital.streamguys1.com/sikkafm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Sikka+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 65,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://sikkafm-atunwadigital.streamguys1.com/sikkafm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Skyy Power FM 93.5",
+  "displayName": "Skyy Power FM 93.5",
+  "city": "Takoradi",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://node-13.zeno.fm/8ct99fxeq8quv?rj-ttl=5&rj-tok=AAABdteLwYoAcoGfvNmnU_W30w",
+  "website": "http://skyypowerfm.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 66,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-13.zeno.fm/8ct99fxeq8quv?rj-ttl=5&rj-tok=AAABdteLwYoAcoGfvNmnU_W30w": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Inspiration Radio",
+  "displayName": "Inspiration Radio",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://radio.localstreamgh.com/listen/inspirational_radio_/radio.mp3",
+  "website": "https://radio.localstreamgh.com/",
+  "logo": "https://ui-avatars.com/api/?name=Inspiration+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 67,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.localstreamgh.com/listen/inspirational_radio_/radio.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kessben FM 93.3",
+  "displayName": "Kessben FM 93.3",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk \u2022 Sports",
+  "streamUrl": "https://kessben933fmkumasi-atunwadigital.streamguys1.com/kessben933fmkumasi",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Kessben+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 68,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://kessben933fmkumasi-atunwadigital.streamguys1.com/kessben933fmkumasi": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Time FM 96.9",
+  "displayName": "Time FM 96.9",
+  "city": "Obuasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/p1hec666rrhvv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Time+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 69,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/p1hec666rrhvv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Rainbow Radio 87.5",
+  "displayName": "Rainbow Radio 87.5",
+  "city": "London / Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://node-15.zeno.fm/wv4tseqxk8quv?rj-ttl=5&rj-tok=AAABdtKQ-zAApp8i1nvprbjDlw",
+  "website": "https://rainbowradioonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Online Radio",
+  "order": 70,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-15.zeno.fm/wv4tseqxk8quv?rj-ttl=5&rj-tok=AAABdtKQ-zAApp8i1nvprbjDlw": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Accra FM 100.5",
+  "displayName": "Accra FM 100.5",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://accrafm-atunwadigital.streamguys1.com/accrafm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Accra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 71,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://accrafm-atunwadigital.streamguys1.com/accrafm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Bramcom Radio",
+  "displayName": "Bramcom Radio",
+  "city": "Accra",
+  "genre": "Variety",
+  "streamUrl": "https://node-30.zeno.fm/5k38xxf1v7zuv?rj-ttl=5&rj-tok=AAABdx0o9UAAN89Op-WH21jpBw",
+  "website": "https://bramcomgh.net/",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/5/92385.v3.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Online Radio",
+  "order": 72,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-30.zeno.fm/5k38xxf1v7zuv?rj-ttl=5&rj-tok=AAABdx0o9UAAN89Op-WH21jpBw": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Osikani FM 99.7",
+  "displayName": "Osikani FM 99.7",
+  "city": "Takoradi",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.lensnetworks.com/proxy/osikani?mp=%2Fosikanifm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Osikani+99.7+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 80,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Western",
+  "order": 73,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.lensnetworks.com/proxy/osikani?mp=%2Fosikanifm": 80
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "ALLOS FM",
+  "displayName": "ALLOS FM",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.radiovexa.com/allos-fm.mp3",
+  "website": "https://listen.radiovexa.com/allos-fm",
+  "logo": "https://listen.radiovexa.com/public/v1/stations/allos-fm/logo",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 74,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.radiovexa.com/allos-fm.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Otec FM 102.9",
+  "displayName": "Otec FM 102.9",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/e9epazpy1xmtv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Otec+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 75,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/e9epazpy1xmtv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kasapa FM 102.5",
+  "displayName": "Kasapa FM 102.5",
+  "city": "Accra",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "https://atunwadigital.streamguys1.com/kasapafm",
+  "website": "https://kasapafmonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 76,
+  "active": true,
+  "mirrors": [
+   "https://kasapafm-atunwadigital.streamguys1.com/kasapafm"
+  ],
+  "urlBitrates": {
+   "https://atunwadigital.streamguys1.com/kasapafm": 128,
+   "https://kasapafm-atunwadigital.streamguys1.com/kasapafm": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://kasapafm-atunwadigital.streamguys1.com/kasapafm",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "Abusua FM 96.5",
+  "displayName": "Abusua FM 96.5",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://abusuafm-atunwadigital.streamguys1.com/abusuafm",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 77,
+  "active": true,
+  "mirrors": [
+   "https://atunwadigital.streamguys1.com/abusuafm"
+  ],
+  "urlBitrates": {
+   "https://abusuafm-atunwadigital.streamguys1.com/abusuafm": 128,
+   "https://atunwadigital.streamguys1.com/abusuafm": 128
+  },
+  "mirrorBitrates": [
+   {
+    "url": "https://atunwadigital.streamguys1.com/abusuafm",
+    "bitrate": 128
+   }
+  ]
+ },
+ {
+  "name": "ATL FM 100.5",
+  "displayName": "ATL FM 100.5",
+  "city": "Cape Coast",
+  "genre": "Campus \u2022 Talk \u2022 Music",
+  "streamUrl": "https://atlfm1005.radioca.st/stream",
+  "website": "https://atlfm.ucc.edu.gh/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Central",
+  "order": 78,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://atlfm1005.radioca.st/stream": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Zaa Radio 99.3",
+  "displayName": "Zaa Radio 99.3",
+  "city": "Tamale",
+  "genre": "News \u2022 Talk \u2022 Music",
+  "streamUrl": "http://stream.zaaradio.com:60700/Zaa",
+  "website": "https://zaaradio.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "dagbani",
+  "country": "Ghana",
+  "category": "Northern",
+  "order": 79,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://stream.zaaradio.com:60700/Zaa": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Top FM 103.1",
+  "displayName": "Top FM 103.1",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/54vp9k57py8uv",
+  "website": "",
+  "logo": "",
+  "bitrate": 48,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 80,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/54vp9k57py8uv": 48
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Wontumi Radio 101.3",
+  "displayName": "Wontumi Radio 101.3",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/52tfg9yx8qzuv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 81,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/52tfg9yx8qzuv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Holy FM 88.3",
+  "displayName": "Holy FM 88.3",
+  "city": "Aflao",
+  "genre": "Gospel \u2022 Christian",
+  "streamUrl": "https://stream.zeno.fm/hpf76362hxquv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "ewe",
+  "country": "Ghana",
+  "category": "Volta",
+  "order": 82,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/hpf76362hxquv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Sungmaale FM 90.5",
+  "displayName": "Sungmaale FM 90.5",
+  "city": "Wa",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/hug5bbu8z98uv",
+  "website": "",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "waale",
+  "country": "Ghana",
+  "category": "Upper West",
+  "order": 83,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/hug5bbu8z98uv": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Eastern FM 105.1",
+  "displayName": "Eastern FM 105.1",
+  "city": "Koforidua",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/y1gfh2e3bf9uv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Eastern",
+  "order": 84,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/y1gfh2e3bf9uv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Rite FM 90.1",
+  "displayName": "Rite FM 90.1",
+  "city": "Somanya",
+  "genre": "News \u2022 Talk \u2022 Agriculture",
+  "streamUrl": "https://stream.zeno.fm/2kbfcayceddvv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Eastern",
+  "order": 85,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/2kbfcayceddvv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Owass FM 107.3",
+  "displayName": "Owass FM 107.3",
+  "city": "Obuasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/z5gc25zqc18uv",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 86,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/z5gc25zqc18uv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Class FM 91.3",
+  "displayName": "Class FM 91.3",
+  "city": "Accra",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/n957ch401a0uv",
+  "website": "https://classfmonline.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 87,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/n957ch401a0uv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Bible FM",
+  "displayName": "Bible FM",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://listen.openstream.co/3891/audio",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Bible+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 88,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.openstream.co/3891/audio": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Bryt FM 99.1",
+  "displayName": "Bryt FM 99.1",
+  "city": "Koforidua",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/kxw7vk7nq7zuv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Bryt+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Eastern",
+  "order": 89,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/kxw7vk7nq7zuv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Promise Radio 102.7",
+  "displayName": "Promise Radio 102.7",
+  "city": "Kumasi",
+  "genre": "Gospel \u2022 Christian",
+  "streamUrl": "https://promisefm-atunwadigital.streamguys1.com/promisefm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Promise+Radio+102.7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 90,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://promisefm-atunwadigital.streamguys1.com/promisefm": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "EBS 95.7 FM",
+  "displayName": "EBS 95.7 FM",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://ebsradio957fm-atunwadigital.streamguys1.com/ebsradio957fm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=EBS+95.7+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 91,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://ebsradio957fm-atunwadigital.streamguys1.com/ebsradio957fm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Fire Service Radio (GNFS)",
+  "displayName": "Fire Service Radio (GNFS)",
+  "city": "Accra",
+  "genre": "Public Safety \u2022 Talk",
+  "streamUrl": "https://forwardmystream.com/gnfsofficial",
+  "website": "",
+  "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fforwardmystream.com&size=128",
+  "bitrate": 113,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 92,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://forwardmystream.com/gnfsofficial": 113
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "GHRadio1",
+  "displayName": "GHRadio1",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/dzgdmrn0c5zuv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=GHRadio1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 93,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/dzgdmrn0c5zuv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio 247 90.3",
+  "displayName": "Radio 247 90.3",
+  "city": "Accra",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://radio.localstreamgh.com/listen/radio247/radio.mp3",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Radio247+90.3+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 192,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 94,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.localstreamgh.com/listen/radio247/radio.mp3": 192
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Hot FM 108.9",
+  "displayName": "Hot FM 108.9",
+  "city": "Accra",
+  "genre": "Music \u2022 Entertainment",
+  "streamUrl": "https://hot939fm-atunwadigital.streamguys1.com/hot939fm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Hot+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 95,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://hot939fm-atunwadigital.streamguys1.com/hot939fm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Solid FM 103.7",
+  "displayName": "Solid FM 103.7",
+  "city": "Kumasi",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/8dayw665khruv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Solid+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 96,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/8dayw665khruv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kings Radio 100.3",
+  "displayName": "Kings Radio 100.3",
+  "city": "Konongo",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/18108hya1rhvv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Kings+Radio+100.3fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 97,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/18108hya1rhvv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "LiveXtra",
+  "displayName": "LiveXtra",
+  "city": "Accra",
+  "genre": "Music \u2022 Entertainment",
+  "streamUrl": "https://node-29.zeno.fm/7586sp6mua0uv?rj-ttl=5&rj-tok=AAABdtK_vI8AwopbZYmWFHLrNw",
+  "website": "http://livefmghana.com/",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Greater Accra",
+  "order": 98,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-29.zeno.fm/7586sp6mua0uv?rj-ttl=5&rj-tok=AAABdtK_vI8AwopbZYmWFHLrNw": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Kumerica Radio",
+  "displayName": "Kumerica Radio",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/ywcmn7hpha0uv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Kumerica+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 99,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/ywcmn7hpha0uv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Leerich FM",
+  "displayName": "Leerich FM",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://play.streamafrica.net/leerichfm",
+  "website": "https://play.streamafrica.net/",
+  "logo": "https://ui-avatars.com/api/?name=Leerich+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 100,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://play.streamafrica.net/leerichfm": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Adom Fie FM",
+  "displayName": "Adom Fie FM",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://listen.openstream.co/4469/audio",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Adom+Fie+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 101,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.openstream.co/4469/audio": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Akoma FM 87.9",
+  "displayName": "Akoma FM 87.9",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://akomafm-atunwadigital.streamguys1.com/akomafm",
+  "website": "https://3news.com/",
+  "logo": "https://ui-avatars.com/api/?name=Akoma+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 102,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://akomafm-atunwadigital.streamguys1.com/akomafm": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Angel FM 96.1",
+  "displayName": "Angel FM 96.1",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://angelfm-atunwadigital.streamguys1.com/angelfm",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Angel+FM+96.1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 103,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://angelfm-atunwadigital.streamguys1.com/angelfm": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Anidaso FM 101.5",
+  "displayName": "Anidaso FM 101.5",
+  "city": "Kumasi",
+  "genre": "News \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/teccg9h3rs8uv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Anidaso+101.5+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 64,
+  "codec": "MP3",
+  "language": "akan",
+  "country": "Ghana",
+  "category": "Ashanti",
+  "order": 104,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/teccg9h3rs8uv": 64
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Mothers FM",
+  "displayName": "Mothers FM",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/gkq3e4hzgrhvv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Mothers+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 105,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/gkq3e4hzgrhvv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "B-Zar Radio",
+  "displayName": "B-Zar Radio",
+  "city": "",
+  "genre": "Music \u2022 News",
+  "streamUrl": "https://node-22.zeno.fm/mbzfkyrfkzzuv?rj-ttl=5&rj-tok=AAABdyiX_LoAerhRUzCmxkUzTg",
+  "website": "",
+  "logo": "https://cdn.onlineradiobox.com/img/logo/2/92582.v4.png",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 106,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://node-22.zeno.fm/mbzfkyrfkzzuv?rj-ttl=5&rj-tok=AAABdyiX_LoAerhRUzCmxkUzTg": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Ndwompa Radio",
+  "displayName": "Ndwompa Radio",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/k2k1nef461zuv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Ndwompa+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 107,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/k2k1nef461zuv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Netbuzz Radio",
+  "displayName": "Netbuzz Radio",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/a4pgca7wzv8uv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Netbuzz+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 108,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/a4pgca7wzv8uv": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Apostolic Fire Radio",
+  "displayName": "Apostolic Fire Radio",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://stream.zeno.fm/hwmqc2yz2mzuv",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Apostolic+Fire+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 109,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://stream.zeno.fm/hwmqc2yz2mzuv": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Asempafie Fm",
+  "displayName": "Asempafie Fm",
+  "city": "",
+  "genre": "Music \u2022 Talk",
+  "streamUrl": "https://listen.openstream.co/5775/audio.mp3/audio",
+  "website": "",
+  "logo": "https://ui-avatars.com/api/?name=Asempafie+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "english",
+  "country": "Ghana",
+  "category": "Ghana",
+  "order": 110,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://listen.openstream.co/5775/audio.mp3/audio": 128
+  },
+  "mirrorBitrates": []
+ }
+]
